@@ -1,0 +1,23 @@
+name: seopop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - seo
+    - marketing
+    - ai-search
+    - local-seo
+    - remote
+about:
+  title: Seopop
+  description: SEO and AI search for one site or many - site audits, keywords, backlinks, rank tracking, AI mentions and Google Maps rank grids
+  icon: https://raw.githubusercontent.com/seopop/SEO-Pop-MCP-Server/main/assets/logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://seopop.io/mcp
+oauth:
+  - provider: seopop
+    secret: seopop.personal_access_token
+    env: SEOPOP_PERSONAL_ACCESS_TOKEN
